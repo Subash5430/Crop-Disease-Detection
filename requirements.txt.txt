@@ -1,0 +1,8 @@
+numpy
+pillow
+tensorflow>=2.10
+scikit-learn
+flask
+gunicorn
+opencv-python-headless
+matplotlib
